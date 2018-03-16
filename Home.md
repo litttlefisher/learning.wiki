@@ -6,5 +6,7 @@
 |4|线程池|待补充|
 |5|CAS|待补充|
 |6|AQS|待补充|
+|7|支付宝系统架构（内部架构图）|[链接][2]|
 
 [1]: http://blog.csdn.net/lemon_tree12138/article/details/48783535
+[2]: https://github.com/litttlefisher/learning/blob/master/%E6%94%AF%E4%BB%98%E5%AE%9D%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%EF%BC%88%E5%86%85%E9%83%A8%E6%9E%B6%E6%9E%84%E5%9B%BE%EF%BC%89.pdf
