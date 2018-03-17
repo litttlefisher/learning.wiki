@@ -13,6 +13,8 @@
 |11|Spring AOP理论|[链接][6]|
 |12|什么是脏读，不可重复读，幻读|[链接][7]|
 |13|红黑树(Red-black tree)|[链接][8]|
+|14|Dubbo介绍|[链接][9]|
+|15|MyBatis Generator 详解|[链接][10]|
 
 [1]: http://blog.csdn.net/lemon_tree12138/article/details/48783535
 [2]: https://github.com/litttlefisher/learning/blob/master/%E6%94%AF%E4%BB%98%E5%AE%9D%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%EF%BC%88%E5%86%85%E9%83%A8%E6%9E%B6%E6%9E%84%E5%9B%BE%EF%BC%89.pdf
@@ -22,3 +24,5 @@
 [6]: http://www.littlefisher.site/2017/06/13/Spring%20AOP%E7%90%86%E8%AE%BA/
 [7]: http://www.littlefisher.site/2017/06/02/%E4%BB%80%E4%B9%88%E6%98%AF%E8%84%8F%E8%AF%BB%EF%BC%8C%E4%B8%8D%E5%8F%AF%E9%87%8D%E5%A4%8D%E8%AF%BB%EF%BC%8C%E5%B9%BB%E8%AF%BB/
 [8]: http://www.littlefisher.site/2016/11/09/%E7%BA%A2%E9%BB%91%E6%A0%91(Red-black%20tree)/
+[9]: http://dubbo.io/books/dubbo-user-book/
+[10]: http://blog.csdn.net/isea533/article/details/42102297
