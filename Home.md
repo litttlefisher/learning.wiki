@@ -17,7 +17,7 @@
 |15|MyBatis Generator 详解|[链接][10]|
 |16|HashMap在JDK1.8前后区别精简说|[链接][11]|
 |17|ThreadLocal内存泄漏问题精简说|[链接][12]|
-|18|Java中4中引用方式及其在jdk中的应用|TODO|
+|18|Java中4种引用方式及其在JDK中的应用|TODO|
 
 [1]: http://blog.csdn.net/lemon_tree12138/article/details/48783535
 [2]: https://github.com/litttlefisher/learning/blob/master/%E6%94%AF%E4%BB%98%E5%AE%9D%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%EF%BC%88%E5%86%85%E9%83%A8%E6%9E%B6%E6%9E%84%E5%9B%BE%EF%BC%89.pdf
