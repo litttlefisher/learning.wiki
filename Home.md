@@ -1,11 +1,11 @@
 |序号|问题|链接|
 |--|--|--|
 |1|大数据算法：对5亿数据进行排序|[链接][1]|
-|2|ConcurrentHashMap|待补充|
-|3|CopyOnWrite|待补充|
-|4|线程池|待补充|
-|5|CAS|待补充|
-|6|AQS|待补充|
+|2|ConcurrentHashMap|TODO|
+|3|CopyOnWrite|TODO|
+|4|线程池|TODO|
+|5|CAS|TODO|
+|6|AQS|TODO|
 |7|支付宝系统架构（内部架构图）|[链接][2]|
 |8|数据分析修炼手册|[链接][3]|
 |9|Kafka数据可靠性深度解读|[链接][4]|
@@ -15,6 +15,9 @@
 |13|红黑树(Red-black tree)|[链接][8]|
 |14|Dubbo介绍|[链接][9]|
 |15|MyBatis Generator 详解|[链接][10]|
+|16|HashMap在JDK1.8前后区别精简说|[链接][11]|
+|17|ThreadLocal内存泄漏问题精简说|[链接][12]|
+|18|Java中4中引用方式及其在jdk中的应用|TODO|
 
 [1]: http://blog.csdn.net/lemon_tree12138/article/details/48783535
 [2]: https://github.com/litttlefisher/learning/blob/master/%E6%94%AF%E4%BB%98%E5%AE%9D%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%EF%BC%88%E5%86%85%E9%83%A8%E6%9E%B6%E6%9E%84%E5%9B%BE%EF%BC%89.pdf
@@ -26,3 +29,5 @@
 [8]: http://www.littlefisher.site/2016/11/09/%E7%BA%A2%E9%BB%91%E6%A0%91(Red-black%20tree)/
 [9]: http://dubbo.io/books/dubbo-user-book/
 [10]: http://blog.csdn.net/isea533/article/details/42102297
+[11]: https://mp.weixin.qq.com/s/2GnDj-vcFAtx0Ay2qtcYGA
+[12]: https://mp.weixin.qq.com/s/BQmM0W4T3QIbkiKUSJX18A
