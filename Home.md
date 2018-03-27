@@ -1,7 +1,7 @@
 |序号|问题|链接|
 |--|--|--|
 |1|大数据算法：对5亿数据进行排序|[链接][1]|
-|2|ConcurrentHashMap|TODO|
+|2|ConcurrentHashMap|[链接][14]|
 |3|CopyOnWrite|TODO|
 |4|线程池|TODO|
 |5|CAS|TODO|
@@ -33,3 +33,4 @@
 [11]: https://mp.weixin.qq.com/s/2GnDj-vcFAtx0Ay2qtcYGA
 [12]: https://mp.weixin.qq.com/s/BQmM0W4T3QIbkiKUSJX18A
 [13]: http://www.littlefisher.site/2018/03/24/Java%E5%B9%B6%E5%8F%91%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D/
+[14]: https://my.oschina.net/u/3027545/blog/1785477
