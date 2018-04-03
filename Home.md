@@ -19,6 +19,7 @@
 |17|ThreadLocal内存泄漏问题精简说|[链接][12]|
 |18|Java中4种引用方式及其在JDK中的应用|TODO|
 |19|JDK中并发相关内容|[链接][13]|
+|20|58到家MySQL军规升级版|[链接][15]|
 
 [1]: http://blog.csdn.net/lemon_tree12138/article/details/48783535
 [2]: https://github.com/litttlefisher/learning/blob/master/%E6%94%AF%E4%BB%98%E5%AE%9D%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%EF%BC%88%E5%86%85%E9%83%A8%E6%9E%B6%E6%9E%84%E5%9B%BE%EF%BC%89.pdf
@@ -34,3 +35,4 @@
 [12]: https://mp.weixin.qq.com/s/BQmM0W4T3QIbkiKUSJX18A
 [13]: http://www.littlefisher.site/2018/03/24/Java%E5%B9%B6%E5%8F%91%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D/
 [14]: https://my.oschina.net/u/3027545/blog/1785477
+[15]: http://mp.weixin.qq.com/s/YfCORbcCX1hymXBCrZbAZg
