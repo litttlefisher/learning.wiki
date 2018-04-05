@@ -65,6 +65,7 @@
 |13|ZooKeeper入门教程（一）|[链接][17]|
 |14|ZooKeeper 技术内幕初探（二）|[链接][18]|
 |15|ZooKeeper客户端编程(三)|[链接][19]|
+|16|Spring 4.x Task 和 Schedule 概述|[链接][50]|
 
 [1]: http://blog.csdn.net/lemon_tree12138/article/details/48783535
 [2]: https://github.com/litttlefisher/learning/blob/master/%E6%94%AF%E4%BB%98%E5%AE%9D%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%EF%BC%88%E5%86%85%E9%83%A8%E6%9E%B6%E6%9E%84%E5%9B%BE%EF%BC%89.pdf
@@ -115,3 +116,4 @@
 [47]: https://www.jianshu.com/p/db424fac0fab
 [48]: https://www.jianshu.com/p/52757468d2fc
 [49]: https://www.jianshu.com/p/e0042887946d
+[50]: http://zzy.cincout.cn/2016/09/30/spring-task-and-schedule-deep-research/
