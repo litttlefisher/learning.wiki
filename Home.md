@@ -32,7 +32,7 @@
 |9|Semaphore简介|[链接][23]|
 |10|ThreadPoolExecutor简介|[链接][24]|
 |11|AtomicInteger简介|[链接][25]|
-|12|FutureTask相关|[链接][]|
+|12|FutureTask相关|TODO|
 
 ## Dubbo
 |序号|问题|链接|
@@ -46,7 +46,7 @@
 |7|Dubbo中服务消费者和服务提供者之间的请求和响应过程|[链接][46]|
 |8|Dubbo中集群Cluster，负载均衡，容错，路由解析|[链接][47]|
 |9|Dubbo中订阅和通知解析|[链接][48]|
-|10|Dubbo中Directory解析|TODO|
+|10|Dubbo中Directory解析|[链接][49]|
 
 ## 其他
 |序号|问题|链接|
