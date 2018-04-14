@@ -7,9 +7,9 @@
 |4|Vector简介|[链接][36]|
 |5|Stack简介|[链接][35]|
 |6|CopyOnWriteArrayList简介|[链接][34]|
-|7|HashMap简介|[链接][33]|
+|7|HashMap简介(jdk1.7)|[链接][33]|
 |8|HashTable简介|[链接][32]|
-|9|ConcurrentHashMap简介|[链接][31]|
+|9|ConcurrentHashMap简介(jdk1.7)|[链接][31]|
 |10|TreeMap简介|[链接][30]|
 |11|HashSet简介|[链接][29]|
 |12|TreeSet简介|[链接][28]|
