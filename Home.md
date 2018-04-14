@@ -10,13 +10,14 @@
 |7|HashMap简介(jdk1.7)|[链接][33]|
 |8|HashTable简介|[链接][32]|
 |9|ConcurrentHashMap简介(jdk1.7)|[链接][31]|
-|10|TreeMap简介|[链接][30]|
-|11|HashSet简介|[链接][29]|
-|12|TreeSet简介|[链接][28]|
-|13|CopyOnWriteArraySet简介|[链接][27]|
-|14|ArrayBlockingQueue简介|[链接][26]|
-|15|LinkedBlockingQueue简介|[链接][40]|
-|16|ConcurrentLinkedQueue简介|[链接][41]|
+|10|ConcurrentHashMap简介(jdk1.8)|[链接][51]|
+|11|TreeMap简介|[链接][30]|
+|12|HashSet简介|[链接][29]|
+|13|TreeSet简介|[链接][28]|
+|14|CopyOnWriteArraySet简介|[链接][27]|
+|15|ArrayBlockingQueue简介|[链接][26]|
+|16|LinkedBlockingQueue简介|[链接][40]|
+|17|ConcurrentLinkedQueue简介|[链接][41]|
 
 ## 并发、多线程
 |序号|问题|链接|
@@ -118,3 +119,4 @@
 [48]: https://www.jianshu.com/p/52757468d2fc
 [49]: https://www.jianshu.com/p/e0042887946d
 [50]: http://zzy.cincout.cn/2016/09/30/spring-task-and-schedule-deep-research/
+[51]: https://www.jianshu.com/p/cf5e024d9432
