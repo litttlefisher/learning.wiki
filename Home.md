@@ -70,6 +70,7 @@
 |16|Spring 4.x Task 和 Schedule 概述|[链接][50]|
 |17|Spring启动说明|[链接][52]|
 |18|ZooKeeper原理与应用|[链接][53]|
+|19|真正理解线程上下文类加载器（多案例分析）|[链接][54]|
 
 [1]: http://blog.csdn.net/lemon_tree12138/article/details/48783535
 [2]: https://github.com/litttlefisher/learning/blob/master/%E6%94%AF%E4%BB%98%E5%AE%9D%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%EF%BC%88%E5%86%85%E9%83%A8%E6%9E%B6%E6%9E%84%E5%9B%BE%EF%BC%89.pdf
@@ -124,3 +125,4 @@
 [51]: https://www.jianshu.com/p/afced7423ce6
 [52]: http://www.littlefisher.site/2018/04/22/Spring%E5%90%AF%E5%8A%A8%E8%AF%B4%E6%98%8E%EF%BC%8C%E5%8C%85%E6%8B%AC%E8%A7%A3%E6%9E%90%E3%80%81%E5%8A%A0%E8%BD%BD%EF%BC%8CAop%E5%A4%84%E7%90%86%EF%BC%8C%E4%BA%8B%E5%8A%A1%E5%A4%84%E7%90%86/
 [53]: http://www.littlefisher.site/2018/04/19/ZooKeeper%E5%8E%9F%E7%90%86%E4%B8%8E%E5%BA%94%E7%94%A8/
+[54]: https://blog.csdn.net/yangcheng33/article/details/52631940
